@@ -1,0 +1,7 @@
+Bonjour à vous et merci d'utiliser DeployX
+
+Pour utiliser DeployX penser à avoir une connexion internet,
+
+merci de ne pas toucher ou modifier le code source d'un quelconque fichier, cela pourrais entrainer des instabilité,
+
+sur ceux bonne utilisation et n'hésitez pas à donner un avis.
